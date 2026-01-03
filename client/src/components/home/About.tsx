@@ -16,16 +16,19 @@ export default function About() {
             viewport={{ once: true }}
             transition={{ duration: 0.6 }}
           >
-            <span className="text-secondary font-medium tracking-widest uppercase mb-4 block">Nuestra Historia</span>
+            <span className="text-secondary font-medium tracking-widest uppercase mb-4 block">Our Story</span>
             <h2 className="text-4xl md:text-5xl font-serif text-primary mb-8">
-              Tradición culinaria con un toque moderno
+              Culinary tradition with a modern touch
             </h2>
             <div className="space-y-6 text-lg text-gray-600 leading-relaxed">
               <p>
-                The Pour House nació del deseo de crear un espacio donde la gastronomía excepcional se encuentra con la calidez sureña. Desde nuestra apertura en Crossville, nos hemos dedicado a redefinir la experiencia culinaria local.
+                The Pour House was born from the desire to create a sanctuary where high gastronomy intertwines with Southern warmth. Since our opening in Crossville, Tennessee, we have dedicated ourselves to transforming the local culinary experience into something intimate, memorable, and deeply human.
               </p>
               <p>
-                Creemos que cada plato debe contar una historia. Utilizamos ingredientes frescos y locales de Tennessee, transformándolos con técnicas clásicas y una visión contemporánea para sorprender a su paladar en cada bocado.
+                Every dish we serve tells a story: that of our fresh, local ingredients, grown in Tennessee lands, and that of our culinary roots, which combine classic techniques with a contemporary vision. The result is a symphony of flavors that awakens the senses and honors tradition with creativity.
+              </p>
+              <p>
+                Here, one doesn't just come to eat. One comes to feel, to share, to celebrate.
               </p>
             </div>
 
@@ -33,17 +36,17 @@ export default function About() {
               <div className="text-center p-4 bg-white shadow-sm rounded-lg border border-primary/5">
                 <Clock className="mx-auto text-secondary mb-2 h-8 w-8" />
                 <div className="text-3xl font-serif font-bold text-primary">15+</div>
-                <div className="text-sm text-gray-500">Años de Exp.</div>
+                <div className="text-sm text-gray-500">Years Exp.</div>
               </div>
               <div className="text-center p-4 bg-white shadow-sm rounded-lg border border-primary/5">
                 <Award className="mx-auto text-secondary mb-2 h-8 w-8" />
                 <div className="text-3xl font-serif font-bold text-primary">12</div>
-                <div className="text-sm text-gray-500">Premios</div>
+                <div className="text-sm text-gray-500">Awards</div>
               </div>
               <div className="text-center p-4 bg-white shadow-sm rounded-lg border border-primary/5">
                 <Users className="mx-auto text-secondary mb-2 h-8 w-8" />
                 <div className="text-3xl font-serif font-bold text-primary">5k+</div>
-                <div className="text-sm text-gray-500">Clientes Felices</div>
+                <div className="text-sm text-gray-500">Happy Guests</div>
               </div>
             </div>
           </motion.div>
@@ -59,12 +62,12 @@ export default function About() {
             <div className="relative z-10 rounded-lg overflow-hidden shadow-2xl">
               <img 
                 src={chefImage} 
-                alt="Chef Ejecutivo" 
+                alt="Restaurant Interior" 
                 className="w-full h-auto object-cover aspect-[4/5]"
               />
               <div className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/90 to-transparent p-8 pt-24 text-white">
-                <h3 className="text-2xl font-serif">Chef Alexander Stone</h3>
-                <p className="text-secondary">Chef Ejecutivo</p>
+                <h3 className="text-2xl font-serif">The Pour House</h3>
+                <p className="text-secondary">Crossville, TN</p>
               </div>
             </div>
             
