@@ -1,7 +1,7 @@
 import { motion } from "framer-motion";
 import { Badge } from "@/components/ui/badge";
 import { Award, Clock, Users } from "lucide-react";
-import interiorImage from "@assets/stock_images/interior_of_a_sophis_e6e2664c.jpg";
+import interiorImage from "@assets/Screenshot_20260102-220530_(1)_1767407956273.jpg";
 
 export default function About() {
   return (
@@ -63,7 +63,7 @@ export default function About() {
               <img 
                 src={interiorImage} 
                 alt="Restaurant Interior" 
-                className="w-full h-auto object-cover aspect-[4/5]"
+                className="w-full h-auto object-cover aspect-[4/3]"
               />
               <div className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/90 to-transparent p-8 pt-24 text-white">
                 <h3 className="text-2xl font-serif">The Pour House</h3>

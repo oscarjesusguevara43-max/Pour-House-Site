@@ -1,17 +1,23 @@
 import { useState } from "react";
 import { Dialog, DialogContent, DialogTrigger } from "@/components/ui/dialog";
-import { Maximize2, X } from "lucide-react";
-import restaurantInterior from "@assets/stock_images/interior_of_a_sophis_e6e2664c.jpg";
-import cocktail from "@assets/stock_images/gourmet_cocktail_dri_e771643b.jpg";
-import dessert from "@assets/stock_images/delicious_chocolate__2902ce6b.jpg";
-import steak from "@assets/generated_images/elegant_dark_moody_gourmet_steak_dish.png";
+import { Maximize2 } from "lucide-react";
+
+import barInterior from "@assets/Screenshot_20260102-220527_(1)_1767407875299.jpg";
+import chickenBaskets from "@assets/Screenshot_20260102-220537_(1)_1767407956313.jpg";
+import fishChips from "@assets/Screenshot_20260102-220539_(2)_1767407956357.jpg";
+import fishChips2 from "@assets/Screenshot_20260102-220539_(1)_1767407956438.jpg";
+import wallDecor from "@assets/Screenshot_20260102-220552_(1)_1767407956603.jpg";
+import wallDecor2 from "@assets/Screenshot_20260102-220555_(1)_1767407956698.jpg";
+import exteriorSign from "@assets/Screenshot_20260102-220602_(1)_1767407956740.jpg";
 
 const images = [
-  { src: steak, alt: "Plato Signature", span: "md:col-span-2 md:row-span-2" },
-  { src: restaurantInterior, alt: "Ambiente", span: "md:col-span-1 md:row-span-1" },
-  { src: cocktail, alt: "Cócteles Artesanales", span: "md:col-span-1 md:row-span-2" },
-  { src: dessert, alt: "Postres", span: "md:col-span-1 md:row-span-1" },
-  { src: restaurantInterior, alt: "Detalles", span: "md:col-span-1 md:row-span-1" }, // Reusing for demo layout
+  { src: barInterior, alt: "Bar Area", span: "md:col-span-2 md:row-span-2" },
+  { src: chickenBaskets, alt: "Chicken Baskets", span: "md:col-span-1 md:row-span-1" },
+  { src: fishChips, alt: "Fish and Chips", span: "md:col-span-1 md:row-span-1" },
+  { src: wallDecor, alt: "Rustic Wall Decor", span: "md:col-span-1 md:row-span-1" },
+  { src: wallDecor2, alt: "Interior Details", span: "md:col-span-1 md:row-span-1" },
+  { src: exteriorSign, alt: "The Pour House Sign", span: "md:col-span-2 md:row-span-1" },
+  { src: fishChips2, alt: "Fried Fish Plate", span: "md:col-span-1 md:row-span-1" },
 ];
 
 export default function Gallery() {
@@ -21,16 +27,16 @@ export default function Gallery() {
     <section id="gallery" className="py-20 bg-background">
       <div className="container mx-auto px-4 md:px-6">
         <div className="text-center mb-16">
-          <span className="text-secondary font-medium tracking-widest uppercase block mb-2">Galería</span>
-          <h2 className="text-4xl md:text-5xl font-serif text-primary">Un Vistazo a la Experiencia</h2>
+          <span className="text-secondary font-medium tracking-widest uppercase block mb-2">Gallery</span>
+          <h2 className="text-4xl md:text-5xl font-serif text-primary">A Glimpse into the Experience</h2>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-4 grid-rows-2 gap-4 h-[120vh] md:h-[600px]">
+        <div className="grid grid-cols-1 md:grid-cols-4 gap-4 auto-rows-[200px]">
           {images.map((img, index) => (
             <Dialog key={index}>
               <DialogTrigger asChild>
                 <div 
-                  className={`relative overflow-hidden rounded-lg cursor-pointer group ${img.span} h-full`}
+                  className={`relative overflow-hidden rounded-lg cursor-pointer group ${img.span}`}
                   onClick={() => setSelectedImage(img.src)}
                 >
                   <img 
