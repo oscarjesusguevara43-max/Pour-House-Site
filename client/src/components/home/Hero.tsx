@@ -1,7 +1,7 @@
 import { motion } from "framer-motion";
 import { Button } from "@/components/ui/button";
 import { ChevronDown } from "lucide-react";
-import heroImage from "@assets/generated_images/elegant_dark_moody_gourmet_steak_dish.png";
+import heroImage from "@assets/Screenshot_20260102-220524_(1)_1767407447085.jpg";
 
 export default function Hero() {
   const scrollToMenu = () => {
@@ -18,7 +18,7 @@ export default function Hero() {
       <div className="absolute inset-0 z-0">
         <img 
           src={heroImage} 
-          alt="Signature Steak Dish" 
+          alt="The Pour House Tacos" 
           className="w-full h-full object-cover"
         />
         <div className="absolute inset-0 bg-black/40 mix-blend-multiply" />
@@ -34,10 +34,10 @@ export default function Hero() {
           className="max-w-4xl mx-auto"
         >
           <h1 className="text-4xl md:text-6xl lg:text-7xl font-serif text-white mb-6 drop-shadow-lg leading-tight">
-            Tu pausa perfecta <span className="text-secondary italic">comienza aquí</span>
+            Your perfect pause <span className="text-secondary italic">starts here</span>
           </h1>
           <p className="text-lg md:text-2xl text-white/90 font-light mb-10 max-w-2xl mx-auto leading-relaxed">
-            Sabores que cuentan historias, en el corazón de cada copa y cada plato.
+            Flavors that tell stories, at the heart of every glass and every dish.
           </p>
           
           <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
@@ -46,7 +46,7 @@ export default function Hero() {
               className="bg-primary text-primary-foreground hover:bg-primary/90 text-lg px-8 py-6 rounded-none min-w-[200px]"
               onClick={scrollToReservations}
             >
-              Reserva tu mesa
+              Book a table
             </Button>
             <Button 
               size="lg" 
@@ -54,7 +54,7 @@ export default function Hero() {
               className="border-secondary text-secondary hover:bg-secondary hover:text-secondary-foreground text-lg px-8 py-6 rounded-none min-w-[200px] bg-transparent backdrop-blur-sm"
               onClick={scrollToMenu}
             >
-              Ver menú
+              View Menu
             </Button>
           </div>
         </motion.div>

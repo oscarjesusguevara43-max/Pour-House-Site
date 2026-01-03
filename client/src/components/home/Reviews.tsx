@@ -13,22 +13,22 @@ const reviews = [
   {
     name: "Sarah Jenkins",
     rating: 5,
-    text: "Absolutamente impresionante. La mejor experiencia gastronómica en Crossville. El filete estaba cocinado a la perfección y el servicio fue impecable.",
+    text: "Absolutely stunning. Best dining experience in Crossville. The steak was cooked to perfection and the service was impeccable.",
   },
   {
     name: "Michael Torres",
     rating: 5,
-    text: "Un lugar mágico para una cena romántica. El ambiente, la música suave y la comida... todo fue excepcional.",
+    text: "A magical place for a romantic dinner. The atmosphere, the soft music and the food... everything was exceptional.",
   },
   {
     name: "Emily Clark",
     rating: 4,
-    text: "Delicioso menú de cócteles y postres increíbles. Definitivamente volveré por el volcán de chocolate.",
+    text: "Delicious cocktail menu and incredible desserts. Will definitely be back for the chocolate volcano.",
   },
   {
     name: "David Ross",
     rating: 5,
-    text: "La atención al detalle es increíble. Desde que entras hasta que sales te hacen sentir especial. ¡Altamente recomendado!",
+    text: "The attention to detail is incredible. From the moment you walk in until you leave they make you feel special. Highly recommended!",
   }
 ];
 
@@ -37,8 +37,8 @@ export default function Reviews() {
     <section id="reviews" className="py-20 bg-[#2E2E2E] text-white">
       <div className="container mx-auto px-4 md:px-6">
         <div className="text-center mb-16">
-          <span className="text-secondary font-medium tracking-widest uppercase block mb-2">Testimoniales</span>
-          <h2 className="text-4xl md:text-5xl font-serif text-white">Lo Que Dicen Nuestros Clientes</h2>
+          <span className="text-secondary font-medium tracking-widest uppercase block mb-2">Testimonials</span>
+          <h2 className="text-4xl md:text-5xl font-serif text-white">What Our Guests Say</h2>
         </div>
 
         <Carousel 
@@ -75,7 +75,7 @@ export default function Reviews() {
            <div className="flex justify-center items-center gap-2 text-2xl font-serif text-secondary mb-2">
              4.8 <Star fill="currentColor" />
            </div>
-           <p className="text-gray-400 text-sm">Promedio basado en 1,200+ reseñas en Google y TripAdvisor</p>
+           <p className="text-gray-400 text-sm">Average based on 1,200+ reviews on Google and TripAdvisor</p>
         </div>
       </div>
     </section>

@@ -10,7 +10,7 @@ export default function Footer() {
           <div className="space-y-4">
             <h3 className="text-3xl font-serif text-secondary">The Pour House</h3>
             <p className="text-gray-300 leading-relaxed max-w-sm">
-              Sabores que cuentan historias. Una experiencia culinaria inolvidable en el corazón de Crossville, donde cada detalle importa.
+              Flavors that tell stories. An unforgettable culinary experience in the heart of Crossville, where every detail matters.
             </p>
             <div className="flex gap-4 pt-2">
               <a href="#" className="text-secondary hover:text-white transition-colors">
@@ -27,9 +27,9 @@ export default function Footer() {
 
           {/* Column 2: Quick Links */}
           <div className="space-y-4">
-            <h4 className="text-xl font-serif mb-4">Enlaces Rápidos</h4>
+            <h4 className="text-xl font-serif mb-4">Quick Links</h4>
             <ul className="space-y-2">
-              {["Inicio", "Menú", "Reservaciones", "Contacto", "Política de Privacidad"].map((item) => (
+              {["Home", "Menu", "Reservations", "Contact", "Privacy Policy"].map((item) => (
                 <li key={item}>
                   <a href="#" className="text-gray-300 hover:text-secondary transition-colors">
                     {item}
@@ -43,22 +43,22 @@ export default function Footer() {
           <div className="space-y-4">
             <h4 className="text-xl font-serif mb-4">Newsletter</h4>
             <p className="text-gray-300 mb-4">
-              Recibe nuestras promociones especiales y noticias de eventos exclusivos.
+              Receive our special promotions and news about exclusive events.
             </p>
             <form className="flex gap-2" onSubmit={(e) => e.preventDefault()}>
               <input 
                 type="email" 
-                placeholder="Tu correo electrónico" 
+                placeholder="Your email address" 
                 className="bg-white/10 border border-white/20 rounded px-4 py-2 flex-1 focus:outline-none focus:border-secondary text-white"
               />
               <button className="bg-secondary text-secondary-foreground px-4 py-2 rounded font-medium hover:bg-secondary/90 transition-colors">
-                Suscribir
+                Subscribe
               </button>
             </form>
             <div className="pt-6">
-              <p className="text-sm text-gray-400 mb-2">Métodos de pago</p>
+              <p className="text-sm text-gray-400 mb-2">Payment Methods</p>
               <div className="flex gap-3 text-2xl grayscale opacity-70">
-                <span>💳</span> {/* Using emoji as placeholders for payment icons as requested text */}
+                <span>💳</span> 
                 <span>₿</span>
                 <span>🅿️</span>
               </div>
@@ -69,8 +69,8 @@ export default function Footer() {
         <Separator className="bg-white/10 mb-8" />
 
         <div className="flex flex-col md:flex-row justify-between items-center text-sm text-gray-400">
-          <p>© {new Date().getFullYear()} The Pour House Restaurant. Todos los derechos reservados.</p>
-          <p className="mt-2 md:mt-0">Diseñado por Replit Agent</p>
+          <p>© {new Date().getFullYear()} The Pour House Restaurant. All rights reserved.</p>
+          <p className="mt-2 md:mt-0">Designed by Replit Agent</p>
         </div>
       </div>
     </footer>

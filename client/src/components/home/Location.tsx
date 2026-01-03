@@ -21,8 +21,8 @@ export default function Location() {
 
           {/* Contact Info */}
           <div className="p-8 md:p-12 flex flex-col justify-center">
-            <span className="text-secondary font-medium tracking-widest uppercase mb-2 block">Visítanos</span>
-            <h2 className="text-3xl md:text-4xl font-serif text-primary mb-8">Ubicación y Contacto</h2>
+            <span className="text-secondary font-medium tracking-widest uppercase mb-2 block">Visit Us</span>
+            <h2 className="text-3xl md:text-4xl font-serif text-primary mb-8">Location and Contact</h2>
             
             <div className="space-y-8">
               <div className="flex gap-4">
@@ -30,9 +30,9 @@ export default function Location() {
                   <MapPin className="text-primary h-6 w-6" />
                 </div>
                 <div>
-                  <h4 className="font-bold text-lg text-primary mb-1">Dirección</h4>
-                  <p className="text-gray-600">42 North St, Crossville, TN 38555, Estados Unidos</p>
-                  <p className="text-sm text-gray-500 mt-2 italic">Estacionamiento privado disponible al costado del edificio.</p>
+                  <h4 className="font-bold text-lg text-primary mb-1">Address</h4>
+                  <p className="text-gray-600">42 North St, Crossville, TN 38555, United States</p>
+                  <p className="text-sm text-gray-500 mt-2 italic">Private parking available on the side of the building.</p>
                 </div>
               </div>
 
@@ -41,12 +41,12 @@ export default function Location() {
                   <Clock className="text-primary h-6 w-6" />
                 </div>
                 <div>
-                  <h4 className="font-bold text-lg text-primary mb-1">Horarios</h4>
+                  <h4 className="font-bold text-lg text-primary mb-1">Hours</h4>
                   <div className="text-gray-600 grid grid-cols-2 gap-x-8">
-                    <span>Mar - Jue:</span> <span>17:00 - 22:00</span>
-                    <span>Vie - Sáb:</span> <span>17:00 - 23:00</span>
-                    <span>Dom:</span> <span>12:00 - 21:00</span>
-                    <span>Lun:</span> <span>Cerrado</span>
+                    <span>Tue - Thu:</span> <span>5:00 PM - 10:00 PM</span>
+                    <span>Fri - Sat:</span> <span>5:00 PM - 11:00 PM</span>
+                    <span>Sun:</span> <span>12:00 PM - 9:00 PM</span>
+                    <span>Mon:</span> <span>Closed</span>
                   </div>
                 </div>
               </div>
@@ -56,7 +56,7 @@ export default function Location() {
                   <Phone className="text-primary h-6 w-6" />
                 </div>
                 <div>
-                  <h4 className="font-bold text-lg text-primary mb-1">Teléfono</h4>
+                  <h4 className="font-bold text-lg text-primary mb-1">Phone</h4>
                   <a href="tel:+18678998848" className="text-gray-600 hover:text-secondary transition-colors block">
                     +1 867-899-8848
                   </a>

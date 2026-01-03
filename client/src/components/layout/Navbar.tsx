@@ -3,6 +3,7 @@ import { Link, useLocation } from "wouter";
 import { Menu, X, Phone } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
+import logo from "@assets/Screenshot_20260102-222616_(1)_1767407351722.jpg";
 
 export default function Navbar() {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -18,12 +19,12 @@ export default function Navbar() {
   }, []);
 
   const navLinks = [
-    { name: "Inicio", href: "#hero" },
-    { name: "Sobre Nosotros", href: "#about" },
-    { name: "Menú", href: "#menu" },
-    { name: "Galería", href: "#gallery" },
-    { name: "Reseñas", href: "#reviews" },
-    { name: "Ubicación", href: "#location" },
+    { name: "Home", href: "#hero" },
+    { name: "Our Story", href: "#about" },
+    { name: "Menu", href: "#menu" },
+    { name: "Gallery", href: "#gallery" },
+    { name: "Reviews", href: "#reviews" },
+    { name: "Location", href: "#location" },
   ];
 
   const scrollToSection = (e: React.MouseEvent<HTMLAnchorElement>, href: string) => {
@@ -48,9 +49,12 @@ export default function Navbar() {
         <a 
           href="#hero" 
           onClick={(e) => scrollToSection(e, "#hero")}
-          className="text-2xl md:text-3xl font-serif font-bold text-background"
+          className="flex items-center gap-2"
         >
-          The Pour House
+          <img src={logo} alt="The Pour House Logo" className="h-10 w-auto rounded-md" />
+          <span className="text-xl md:text-2xl font-serif font-bold text-background hidden sm:block">
+            The Pour House
+          </span>
         </a>
 
         {/* Desktop Menu */}
@@ -72,7 +76,7 @@ export default function Navbar() {
               el?.scrollIntoView({ behavior: "smooth" });
             }}
           >
-            Reservar Mesa
+            Book a Table
           </Button>
         </div>
 
@@ -106,7 +110,7 @@ export default function Navbar() {
               setIsMobileMenuOpen(false);
             }}
           >
-            Reservar Mesa
+            Book a Table
           </Button>
           <Button 
             variant="outline" 
@@ -115,7 +119,7 @@ export default function Navbar() {
           >
             <a href="tel:+18678998848">
               <Phone className="mr-2 h-4 w-4" />
-              Llamar
+              Call
             </a>
           </Button>
         </div>

@@ -1,7 +1,7 @@
 import { motion } from "framer-motion";
 import { Badge } from "@/components/ui/badge";
 import { Award, Clock, Users } from "lucide-react";
-import chefImage from "@assets/generated_images/professional_executive_chef_portrait.png";
+import interiorImage from "@assets/stock_images/interior_of_a_sophis_e6e2664c.jpg";
 
 export default function About() {
   return (
@@ -61,7 +61,7 @@ export default function About() {
           >
             <div className="relative z-10 rounded-lg overflow-hidden shadow-2xl">
               <img 
-                src={chefImage} 
+                src={interiorImage} 
                 alt="Restaurant Interior" 
                 className="w-full h-auto object-cover aspect-[4/5]"
               />
